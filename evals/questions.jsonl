@@ -1,0 +1,10 @@
+{"question": "What supply chain risks does the company disclose?", "ticker": "AAPL", "expected_section": "1A"}
+{"question": "How does the company describe its competition?", "ticker": "AAPL", "expected_section": "1"}
+{"question": "What legal proceedings are described?", "ticker": "MSFT", "expected_section": "3"}
+{"question": "What are the main cybersecurity risks disclosed?", "ticker": "MSFT", "expected_section": "1C"}
+{"question": "Which risks relate to export controls on advanced chips?", "ticker": "NVDA", "expected_section": "1A"}
+{"question": "How is the company's business segmented?", "ticker": "NVDA", "expected_section": "1"}
+{"question": "What credit and interest rate risks are discussed?", "ticker": "JPM", "expected_section": "1A"}
+{"question": "What regulatory capital requirements are described?", "ticker": "JPM", "expected_section": "1"}
+{"question": "What environmental regulations affect operations?", "ticker": "XOM", "expected_section": "1"}
+{"question": "What commodity price risks does the company face?", "ticker": "XOM", "expected_section": "1A"}
