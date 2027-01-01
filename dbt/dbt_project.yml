@@ -1,0 +1,12 @@
+name: edgar
+version: "1.0.0"
+config-version: 2
+profile: edgar
+model-paths: ["models"]
+test-paths: ["tests"]
+models:
+  edgar:
+    staging:
+      +materialized: view
+    marts:
+      +materialized: table

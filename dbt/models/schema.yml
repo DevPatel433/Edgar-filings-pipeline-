@@ -1,0 +1,16 @@
+version: 2
+models:
+  - name: stg_chunks
+    columns:
+      - name: chunk_key
+        tests: [not_null, unique]
+      - name: accession
+        tests: [not_null]
+      - name: text
+        tests: [not_null]
+  - name: fct_filing_sections
+    columns:
+      - name: accession
+        tests: [not_null]
+      - name: n_chunks
+        tests: [not_null]

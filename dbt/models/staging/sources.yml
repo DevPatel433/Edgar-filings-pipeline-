@@ -1,0 +1,7 @@
+version: 2
+sources:
+  - name: edgar
+    schema: edgar
+    tables:
+      - name: chunks
+        description: Parquet output of spark/chunk_batch.py loaded to BigQuery.
